@@ -61,7 +61,7 @@ Retake patches no Hermes core code and ships no runtime override. It uses the pu
 Install straight from this repo (pin the commit you reviewed with `--ref`):
 
 ```sh
-hermes plugins install wevial/retake
+hermes plugins install kokovial/retake
 ```
 
 Once listed in the Hermes plugin catalog: `hermes plugins install retake`.
